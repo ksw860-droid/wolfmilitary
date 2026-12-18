@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://wolfmil.com/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/hero-tactical.jpg</image:loc>
+      <image:title>울프밀리터리 WOLFMILITARY 전술장비</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/wolf-logo.png</image:loc>
+      <image:title>울프밀리터리 WOLFMILITARY 공식 엠블럼 로고</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/cat-apparel.jpg</image:loc>
+      <image:title>N-2B 항공 점퍼 · 전술의류 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/cat-pouches.jpg</image:loc>
+      <image:title>5.56 트리플 맥파우치 · 전술 파우치 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/cat-field.jpg</image:loc>
+      <image:title>캔버스 럭색 · 필드 기어 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-jacket.jpg</image:loc>
+      <image:title>에어크루 재킷 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-gloves.jpg</image:loc>
+      <image:title>전술 글러브 (MultiCam / OCP)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-belt.jpg</image:loc>
+      <image:title>전술 벨트 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-utilpouch.jpg</image:loc>
+      <image:title>몰리 유틸리티 파우치 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-patch.jpg</image:loc>
+      <image:title>부대마크 자수 패치 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-pvc.jpg</image:loc>
+      <image:title>PVC·벨크로 패치 (MultiCam / Coyote / Olive)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-vest.jpg</image:loc>
+      <image:title>커스텀 플레이트 캐리어 (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-backpack.jpg</image:loc>
+      <image:title>택티컬 백팩 30L (OCP / MultiCam)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wolfmil.com/assets/prod-fieldkit.jpg</image:loc>
+      <image:title>수통·메스틴 필드 키트 (OCP / MultiCam)</image:title>
+    </image:image>
+  </url>
+</urlset>
