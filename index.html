@@ -2337,7 +2337,7 @@ ul{margin:0;padding:0;list-style:none}
       html += '<button type="button" class="pcard-btn pcard-btn--add js-add' + (added ? ' is-added' : '') + '" data-id="' + p.id + '" aria-pressed="' + (added ? 'true' : 'false') + '">' + esc(added ? PRODUCT_UI.added[currentLang] : PRODUCT_UI.add[currentLang]) + '</button>';
       html += '</div></div></article>';
     });
-    if (!html) {
+    if (shown === 0) {
       html = '<div class="product-empty"><strong>' + esc(PRODUCT_UI.searchEmptyTitle[currentLang]) + '</strong>' + esc(PRODUCT_UI.searchEmptyDesc[currentLang]) + '<br><button type="button" class="js-reset-filters">' + esc(PRODUCT_UI.searchEmptyReset[currentLang]) + '</button></div>';
     }
     productGrid.innerHTML = html;
