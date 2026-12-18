@@ -28,7 +28,9 @@ wolfmilitary-site/
   - `견적 문구 복사` → 본문 클립보드 복사
   - 입력값은 서버로 전송되지 않고 브라우저 안에서만 처리됩니다.
 - **오시는 길**: 주소 복사, Google Maps, Naver Map 버튼과 Google Maps 임베드 지도.
-- **반응형**: 데스크탑(1440px), 모바일(390px) 레이아웃 검증 완료. 모바일 햄버거 메뉴 포함.## GitHub Pages 배포 방법
+- **반응형**: 데스크탑(1440px), 모바일(390px) 레이아웃 검증 완료. 모바일 햄버거 메뉴 포함.
+
+## GitHub Pages 배포 방법
 
 1. GitHub에 새 저장소(예: `wolfmilitary-site`)를 만듭니다.
 2. 이 폴더의 `index.html`, `assets/`, `README.md`를 저장소 루트에 업로드합니다.
@@ -53,5 +55,3 @@ wolfmilitary-site/
 - 영문 주소 표기는 도로명 공식 로마자 표기(`Anjeongshopping-ro`)를 사용했습니다.
 - 폰트는 Google Fonts(Barlow Condensed, Noto Sans KR, JetBrains Mono)를 불러오며, 네트워크가 없으면 시스템 폰트로 대체됩니다.
 - 지도는 Google Maps 임베드(`output=embed`)를 사용하므로 인터넷 연결이 필요합니다.
-
-
