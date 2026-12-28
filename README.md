@@ -67,3 +67,23 @@ wolfmilitary-site/
 - 영문 주소 표기는 도로명 공식 로마자 표기(`Anjeongshopping-ro`)를 사용했습니다.
 - 폰트는 Google Fonts(Barlow Condensed, Noto Sans KR, JetBrains Mono)를 불러오며, 네트워크가 없으면 시스템 폰트로 대체됩니다.
 - 지도는 Google Maps 임베드(`output=embed`)를 사용하므로 인터넷 연결이 필요합니다.
+
+## 다국어 버전 (2026-12-28 추가)
+
+`/`(한국어) 외에 6개 언어를 각각 정적 HTML로 제공합니다. 모든 페이지는 같은 디자인·이미지(`/assets/...`)·견적(RFQ) 기능을 그대로 쓰며, 각 페이지 머리에 자기 자신 `canonical`과 7개 언어 + `x-default`(영문) `hreflang` 링크가 들어 있습니다.
+
+| 언어 | 경로 | `<html lang>` |
+|---|---|---|
+| 한국어 | `/` | `ko` |
+| English | `/en/` | `en` |
+| 日本語 | `/ja/` | `ja` |
+| 繁體中文 | `/zh/` | `zh-Hant` |
+| Tiếng Việt | `/vi/` | `vi` |
+| ไทย | `/th/` | `th` |
+| Bahasa Indonesia | `/id/` | `id` |
+
+- 상단 헤더와 제품 모달의 언어 칩 7개(`한국어 · EN · 日本語 · 中文 · VI · ไทย · ID`)는 각 언어 URL로 이동하는 링크입니다. (예전처럼 한 페이지 안에서 문구만 바꾸는 토글이 아닙니다.)
+- 각 페이지의 문구·제품 카탈로그·견적서·JSON-LD(`LocalBusiness`/`Store`, `VideoObject`, `WebSite`)는 그 언어로 번역되어 있고, `VideoObject.uploadDate`는 `2026-12-18T15:36:43+09:00`(KST 포함 ISO 8601)입니다.
+- 전화 문의 버튼(`tel:+821076055067`)과 푸터 전화 항목(`+82 10-7605-5067`)이 위치 섹션·푸터에 추가되어 있습니다.
+- `sitemap.xml`에 7개 URL과 `xhtml:link` 대체 언어가 들어 있습니다.
+- 생성 스크립트와 언어별 번역 원본은 워크스페이스 `work/wolfmil-i18n/`(`build.py`, `lang/*.json`)에 있습니다.
